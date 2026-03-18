@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html  xmlns:th="www.thymeleaf.org">
+    
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div>TODO write content</div>
+        
+        <p th:text="'esto es un texto por thymeleaf'">Esto es un texto :3</p>
+        <p th:text="${saludo}"></p>
+        <br>
+        Nombre: <p th:text="${i.nombre}">muestra el nombre</p>
+        Apellido: <p th:text="${i.apellido}">muestra el nombre</p>
+        Telefono: <p th:text="${i.telefono}">muestra el nombre</p>
+        Correo: <p th:text="${i.correo}">muestra el nombre</p>
+        Edad: <p th:text="${i.edad}">muestra el nombre</p>
+        <br><!-- comment -->
+        Nombre: <p th:text="${i2.nombre}">muestra el nombre</p>
+        Apellido: <p th:text="${i2.apellido}">muestra el apellido</p>
+        Telefono: <p th:text="${i2.telefono}">muestra el telefono</p>
+        Correo: <p th:text="${i2.correo}">muestra el correo</p>
+        Edad: <p th:text="${i2.edad}">muestra el edad</p>
+        <br>
+        <br>
+        <br><!-- comment -->
+        <h1>________________________________________________________________________</h1>
+        <br>
+        <br>
+        Lista sin ordenar: <p th:text="${listaSinOrdenar}"></p>
+        
+        Lista ordenada: <p th:text="${listaOrdenada}"></p>
+        
+    </body>
+</html>
